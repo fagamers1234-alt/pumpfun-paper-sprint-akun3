@@ -14,8 +14,9 @@
 //   empat undian failed-tx +0,92, terburuk +0,88, fee 2x +0,49).
 //   Verifikasi akhir dengan grade-local kit (--driver process):
 //   Net PnL +0,9388 SOL, drawdown maks 1,18%, 330 fill, 142 koin,
-//   interval 90% [0,287, 1,749] SOL, fee 2x +0,5083 SOL,
-//   result_sha256 6704def136d98162c485565fff3dfc0e91dba8fd58141760621bc377c0c59787.
+//   interval 90% [0,287, 1,749] SOL, fee 2x +0,5083 SOL.
+//   (result_sha256 tiap snapshot ada di COORDINATOR.md — sha berubah
+//   setiap kali isi file berubah, jadi tidak ditulis di dalam repo.)
 //
 // Syarat masuk (semua harus lolos): creator menyetor 0,3-2,5 SOL miliknya
 // di slot create; minimal 3 dompet berbeda selain creator sudah membeli;
