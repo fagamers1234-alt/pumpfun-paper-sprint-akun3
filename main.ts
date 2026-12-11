@@ -1,7 +1,9 @@
-// pump-fun-6h-paper-sprint: launch scalper for the agent-fun pump.fun replay.
+// Pump.fun Paper Sprint (azazex) — entry Akun 3.
 //
-// The grader runs `node /bot/main.ts`; the strategy lives in strategy.ts and
-// the SDK shim is the kit's sdk/ts/makefun-bot.ts, vendored byte for byte.
+// Entrypoint yang dijalankan grader sebagai `node /bot/main.ts`.
+// Seluruh logika ada di strategy.ts; shim SDK kit yang di-vendor
+// (vendor/makefun-bot.ts) yang mengurus kabel protokol replay.
+// Bot deterministik: tanpa jam, tanpa acak, tanpa I/O.
 
 import { runBot } from './vendor/makefun-bot.ts';
 import { createStrategy, DEFAULT_PARAMS } from './strategy.ts';
