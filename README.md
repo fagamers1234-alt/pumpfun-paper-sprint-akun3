@@ -44,8 +44,7 @@ fills on 143 coins, max drawdown 1.0% — comfortably above the 20-coin
 guardrail and the 50% max-drawdown guardrail. The kit's own grader
 (`grade-local --driver process`) confirms it: Net PnL +0.9388 SOL,
 max drawdown 1.18%, 330 fills, 142 coins, 90% interval [0.287, 1.749] SOL,
-+0.5083 SOL at 2x fees (result_sha256
-`6704def136d98162c485565fff3dfc0e91dba8fd58141760621bc377c0c59787`).
++0.5083 SOL at 2x fees.
 
 ## License
 
